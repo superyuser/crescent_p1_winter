@@ -1,0 +1,1 @@
+Exactly 3 finished, depaneled PCBAs. Confirm panel count and rails. All 66 placements per board, both sides. No substitutions or omissions without approval. Fit U1, U8 and MK1 (non-L). Solder all four J1 shell tabs. Keep MK1 port clear. C17 and C18 DNP, no paste. Please send placement and panel drawings for approval.

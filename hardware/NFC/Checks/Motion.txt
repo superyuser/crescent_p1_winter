@@ -1,0 +1,12 @@
+Opening and closing, 121 poses per direction. Straight, untilted lift 0 to 6 mm. Screws out.
+Analytic tangent arcs, fixed lengths. Rolling quadrant radius 1.3999 mm. OD 0.160 maximum.
+No unintended wire interference. Values below are conservative floors for sampled cable points vs enlarged obstacles.
+Lead 1 length 17.495438 mm, minimum R 1.394126, max length variation 1.07e-14 mm
+  all 0.08108 to Stake_A1 at 6.00 mm lift
+  rolling part 0.27000 to PCB_1p6102 at 0.00 mm lift
+Lead 2 length 27.307827 mm, minimum R 1.394126, max length variation 7.11e-15 mm
+  all 0.10698 to Stake_B2 at 6.00 mm lift
+  rolling part 0.27000 to PCB_1p6102 at 0.00 mm lift
+Wire-to-wire minimum sampled surface distance 0.990000 mm
+Centerline spacing <= 0.025 mm. A nearest-sample half-step costs at most 0.0125 mm per wire at each pose.
+The return follows the same enforced path. No prediction of elastic equilibrium, buckling, cable set, pull load, adhesive creep or cycle life.

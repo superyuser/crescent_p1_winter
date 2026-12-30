@@ -1,0 +1,10 @@
+layer,name,KiCad_mm,JLC_stack_mm,JLC_guide_mm,KiCad_Dk,JLC_Dk
+surface,solder mask over laminate and in gap,0.012,0.03048,0.03048,3.6,3.8
+surface,solder mask over traces,0.012,0.01524,0.01524,3.6,3.8
+L1,outer copper,0.035,0.035,0.04064,,
+L1-L2,7628 prepreg,0.2104,0.2104,0.2104,4.4,4.4
+L2,ground copper,0.0152,0.0152,0.01524,,
+L2-L3,core,1.065,1.065,1.065,4.4,4.6
+L3,ground and routing,0.0152,0.0152,0.01524,,
+L3-L4,7628 prepreg,0.2104,0.2104,0.2104,4.4,4.4
+L4,outer copper,0.035,0.035,0.04064,,

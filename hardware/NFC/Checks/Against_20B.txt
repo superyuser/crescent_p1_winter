@@ -1,0 +1,5 @@
+Same as 20B after date and revision normalization 11 Gerbers .g1, .g2, .gbl, .gbo, .gbp, .gbs, .gm1, .gtl, .gto, .gtp, .gts
+Same as 20B after date and revision normalization 3 Gerbers .gm1, .gtl, .gts
+Rigid board changes confined to new User.5 display graphics. All electronic parts, copper, drills, zones, and mask retained.
+F1 A1 model via KiCad STEP export matches assembly to 1e-7 mm3 by two solid cuts. Laird mounted Z 11.9895 ... 12.0795
+Both DXF contours are closed and the 13 line and 5 arc segments agree with User.1 to 1e-6 mm, accounting for the vertical axis flip.

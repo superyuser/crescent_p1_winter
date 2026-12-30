@@ -1,0 +1,53 @@
+Crescent_A6_3B_Populated 84 valid solids
+case vs case 0.0 vs contents F 0.0 vs contents B 0.0
+checking other pairs
+near pairs 113
+hits []
+stack width 10 case 0.0 parts 0.0
+10 -0.5 wire overlap case 0.0 parts 0.0
+10 0 wire overlap case 0.0 parts 0.0
+10 0.5 wire overlap case 0.0 parts 0.0
+stack width 11 case 0.0 parts 0.0
+11 -0.5 wire overlap case 0.0 parts 0.0
+11 0 wire overlap case 0.0 parts 0.0
+11 0.5 wire overlap case 0.0 parts 0.0
+Minimum separation (mm), selected pairs
+Insul U2 0.85
+Insul U3 0.85
+Insul U8 0.55
+Insul C13 5.3262
+Insul R31 5.2073
+Stator D1 0.35
+Stator R31 4.2317
+Stator C13 2.6437
+Stator U7 0.9018
+Stator Rear 0.2
+Stator M1_Solder_2 0.2
+Stator Pack 1.7026
+Rotor Rear 0.4
+Rotor Board 1.6
+Plug Front 1.8965
+Plug Rear 1.8965
+Plug Board 0.0
+Plug J2 0.0
+Plug C4 3.9887
+P1 Rear 0.275
+P1 Front 0.9153
+P1 P2 0.45
+P1 C4 3.275
+P2 P3 0.45
+P2 Rear 0.275
+P3 Rear 0.275
+Wire1 Stator 0.525
+Wire1 Wire2 1.25
+Wire1 M1_Solder_1 0.0
+Wire1 Pack 0.6276
+Wire2 D1 0.3564
+Wire2 M1_Solder_1 0.7073
+Wire2 R17 2.945
+Wire2 Stator 0.4794
+Wire2 M1_Solder_2 0.0
+Wire2 Pack 0.6583
+Wire2 Rear 1.172
+Wire2 Rotor 4.018
+complete Crescent_A6_3B_Populated

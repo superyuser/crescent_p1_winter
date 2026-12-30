@@ -1,0 +1,17 @@
+Subject — YDL 601020 three-wire sample drawing and harness feasibility
+
+Hello,
+
+We are evaluating a protected YDL 601020 100 mAh pack for a small wearable. Could you confirm feasibility and send an assembly drawing before we place an order?
+
+Please show the maximum finished length, width and thickness including the protection board, folds, wrap and 10 kΩ NTC. Our trial allows 22 × 10 × 6 mm at delivery and 6.60 mm through normal service. What expansion and stress-free mounting clearances do you require? Please confirm whether the wire exit can be on the long edge at the protection board end.
+
+Our proposed wire exit height is 3.45 mm above the rear face of the pack and 1.55 mm below the PCB at the plug. We need a genuine keyed JST SHR-03V-S-B mating to SM03B-SRSS-TB. Board pin 1 must receive protected positive, 2 protected negative, 3 the NTC referenced to protected negative. Please show both mating faces with pin numbers. Our proposed wire centers are 2.35, 1.35 and 0.35 mm inboard from the protection board end, respectively. Can you confirm actual offsets and wire height from the rear face? Please show the bend-free length at each end and the wire center height at the mated connector.
+
+Please confirm whether you can supply three separate stranded 30 AWG leads with insulated OD no greater than 0.55 mm, approved crimps and a one-time 1.75 mm centerline bend radius. We measure free length along the insulated lead between the pack wrap and plug housing, excluding embedded portions. Please quote nominal free lengths of 23.0 / 21.0 / 19.0 mm for pins 1, 2 and 3 respectively.
+
+Can you hold ±0.5 mm per lead? Please suggest achievable dimensions if these are outside your process and confirm whether you can supply an inert harness sample for mechanical tests. Please specify the required strain relief and assembly slack, and confirm suitability for a 50 mA maximum total load including brief vibration cues, 4.2 V CC/CV charging up to 27 mA, and the NTC resistance table.
+
+This is a feasibility inquiry only. Please wait for drawing approval before building.
+
+Thank you.

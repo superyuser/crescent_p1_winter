@@ -1,0 +1,7 @@
+KiCad / CSV agreement on all 83 F.Cu segments, 2 terminal lands and winding endpoints.
+A1 to nearest other turn, pad 0.3020 mm, coverlay opening 0.2020 mm
+A2 to nearest other turn, pad 0.4700 mm, coverlay opening 0.3700 mm
+Planar winding centerline 386.662 mm, copper 18 um, nominal DC 2.31 ohm at 20 C (no leads)
+Minimum nonlocal copper gap 0.1800 mm, minimum copper to nominal edge 0.3600 mm.
+Loose coil approximation 1.3804 / 1.3804 uH (64 / 128 points). No metal or ferrite. No RF qualification.
+Assuming 6 pF total pin + stray per side gives 193.6 pF per tuning capacitor as an example.

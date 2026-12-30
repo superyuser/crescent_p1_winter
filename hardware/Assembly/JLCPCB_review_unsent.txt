@@ -1,0 +1,21 @@
+Subject — Crescent P1 21F prototype · two separate quotes and engineering review
+
+Hello JLCPCB engineering team,
+
+Please quote exactly three finished, fully assembled rigid PCBAs (the two files for parts and positions are per single board) and separately quote the bare flex with its panel minimum. Please hold production and request approval for any substitutions or artwork changes.
+
+Rigid PCBA
+
+1. Please confirm JLC04161H-7628, nominal 1.6 mm FR-4, four layers, 1 oz outer and 0.5 oz inner, green mask, ENIG and standard double-sided assembly. Please confirm a one-up carrier with rails that meets your 70 × 70 mm handling minimum, or specify the panel count and number of finished units before quoting. Please depanel all three assembled units. Please send the panel drawing and ensure the tooling clears the antenna, USB overhang and narrow ends of the board. Please check the 90 Ω ±10% USB pair on L1 over L2, 0.300 mm width, 0.200 and 0.25154 mm edge gaps. Advise any proposed changes before CAM approval.
+2. U3 is BQ25185DLHR C19725033 on bottom. Please check the 0.25 × 0.50 mm lands, 0.40 mm pitch, 0.15 mm gaps and 1:1 mask for individual dams. Please confirm final mask openings, foil thickness and stencil preview. Lead paste is 0.20 × 0.50 and the 0.90 × 1.50 exposed pad has a 0.85 × 1.38 opening. Please flag any adjustment needed.
+3. On top, U6 TPS259474LRPWR C2864845 has four L-shaped regions and two 0.28 × 1.06 paste apertures per IN and OUT bar. On bottom, U7 DRV2603RUNR C75424 uses ten 0.25 × 0.70 mm apertures. Please confirm preservation. Keep C17 and C18 empty with no paste. M1 and TP10/11 are for hand wiring.
+4. J1 HRO TYPE-C-31-M-12 C165948 has 12 unique SMT sites. Please check the lot drawing and finished plated slots, two 0.60 × 1.40 and two 0.60 × 1.70 mm, nominal rings 0.20 mm. Confirm the two Ø0.65 NPTH locator centers 5.78 mm apart. Include soldering all four grounded shell tabs. The J2 JST C160403 CPL already uses the body center. Please verify all three leads and both anchors.
+5. Please check assembly and rework clearance for Q1/Q5, U2/R3 and U7/R17. Conservative modeled gaps are 0.480, 0.490 and 0.795 mm respectively. Keep MK1's top acoustic port clear.
+6. Please confirm available stock including attrition, lead times and minimums for C22392403 (exact CMM-4030DT-261075-TR, non-L, please confirm lot condition), C75424, C5118826 (chip antenna), C2867856, C861369 (R14 Yageo RT0603BRD0739K2L 39.2 kohm) and C861088 (R15 Yageo RT0603BRD0711K3L 11.3 kohm). Both 0603 resistors require 0.1% tolerance and 25 ppm/K. Please source and fit U1 MDBT50Q-1MV2 and U8 TLV7042DDFR in the same build. Please quote lead times in parallel and confirm 66 placements per board, 198 across all three boards before attrition. Please provide manufacturer pulse curves for C270612 if available.
+7. Please preserve both white markings below the mounting holes. The left mark has P1 between two four-point stars above DEC '26. The right mark is the Bubble signature. Please keep order identifiers clear of both and include these details in the top legend proof.
+
+Separate F1 flex
+
+Please quote an 18 × 10 mm single-sided flex, 25 µm PI, 0.07 mm finished, 0.5 oz copper, yellow coverlay, 1 µin ENIG. F.Mask specifies coverlay openings. Please confirm panelization, profile and coverlay tolerances, 0.202 mm nominal A1 opening to adjacent turn, 0.360 mm minimum copper to cut, 0.160 mm line and 0.180 mm gap. Please preserve both terminals and inspect for bridges within the continuous winding. No second copper, added shield, stiffener, backing adhesive or added cutouts.
+
+Thank you.

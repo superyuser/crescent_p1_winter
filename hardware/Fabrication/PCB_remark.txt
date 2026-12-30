@@ -1,0 +1,1 @@
+JLC04161H-7628, 1.6 mm, ENIG. L1/L2 USB differential 90 ohm +/-10%, W 0.300 mm, gaps 0.200 and 0.25154 mm. Preserve outline, antenna keepout, J1 slots and overhang. Keep order ID off P1 date and Bubble marks. Confirm panel and CAM before release.

@@ -1,0 +1,11 @@
+Item,Qty,Assembly,Requirement,Status
+C17 C18,2,PCB,0402 matched C0G one per NFC pin to GND,Leave empty until assembled inductance measured then hand fit for RF
+TP10 TP11,2,PCB,0.96 x 0.72 mm hand solder pads front side no paste,Etched into PCB
+F1,1,Flex,JLCPCB 1L FPC 18 x 10 mm 10 turns 25 um PI 18 um Cu 0.07 mm finished yellow PI coverlay ENIG 1 uin,20C mechanical drawing with 20B copper - see Flex/Build.md
+MHLL6060-300,1,Lid,Laird 60 x 60 mm sheet trim to 18 x 10 with A1 open notch and A2 rounded aperture per 20C DXF,0.09 mm max installed with adhesive and cover tape
+Lid adhesive,1,Lid,0.05 mm electrically insulating transfer adhesive fitted to flex outline,Confirm thickness and peel strength
+TP10 to A1,1,Harness,Insulated solderable wire OD 0.16 mm maximum - 17.495 mm modeled path,Trial cut and strip on fixture - confirm cyclic bend capability
+TP11 to A2,1,Harness,Insulated solderable wire OD 0.16 mm maximum - 27.308 mm modeled path,Trial cut and strip on fixture - confirm cyclic bend capability
+Twin_guide_20C,1,Board surface,Dielectric guide 2.33 x 1.17 x 0.50 mm floor 0.10 mm - 2 channels along Y,See Mechanical/CAD - qualify process on coupon
+Guide PSA,1,Board surface,Insulating transfer film 2.33 x 1.17 x 0.05 mm,Verify component lands and adhesion
+Soft insulating stakes,5,Harness,Two within guide and three on backing per Build.md,Trial on scrap - material and bond qualification pending

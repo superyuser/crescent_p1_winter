@@ -1,0 +1,31 @@
+USB 10 x 5.5 0.15 0.32
+USB Large flush 0.103174 0.32
+USB Large 0.10 inward 0.007028 0.22
+USB Large 0.15 inward 0.0 0.17
+USB Large offset and 0.20 inward 0.0 0.12
+USB Large offset and 0.20 inward 0.0 0.12
+USB Large offset and 0.20 inward 0.0 0.12
+USB Large offset and 0.20 inward 0.0 0.12
+USB Large 0.25 inward 0.0 0.07
+USB Large 0.30 inward 0.0 0.02
+Key [1, 0.36, 0.21, 0.0, 0.0, 0.36, 0.19, 0.0]
+Key [2, 0.36, 0.21, 0.0, 0.0, 0.36, 0.19, 0.0]
+Key [3, 0.36, 0.21, 0.0, 0.0, 0.36, 0.19, 0.0]
+Head protrusion 1 0.94 0.15
+Head protrusion 2 0.94 0.15
+Head protrusion 3 0.94 0.15
+dummy 7.0 0.55 0.0
+dummy 7.2 0.35 0.0
+nose gap 0.3
+nose gap 0.3
+H1 board-to-shank clearance 0.2 thread core minimum 0.0
+shift/check board only 0.1
+shift/check board only 0.1
+H2 board-to-shank clearance 0.2 thread core minimum 0.0
+shift/check board only 0.1
+shift/check board only 0.1
+M1_VZ3_body to led 1 and 2 0.27646 2.614871
+Rotor_keepout to led 1 and 2 7.125667 10.818609
+Motor_wire_1 to led 1 and 2 0.245 0.248241
+Motor_wire_2 to led 1 and 2 0.245 0.248241
+PASS

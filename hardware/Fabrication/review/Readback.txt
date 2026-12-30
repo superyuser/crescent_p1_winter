@@ -1,0 +1,19 @@
+BOM 46 CPL Counter({'Bottom': 37, 'Top': 29})
+Outline 22 primitives. Extents 38.79989 33.24995 mm. Largest endpoint discrepancy 2.42e-05 mm
+Outline 8 primitives. Extents 18.0 10.0 mm. Largest endpoint discrepancy 0.0 mm
+Paste shapes by critical footprint [('U1', 61), ('U3', 11), ('U6', 12), ('U7', 10), ('MK1', 8), ('J1', 16), ('J2', 5)]
+U3 gbl Counter({(0.25, 0.5): 10, (0.9, 1.5): 1})
+U3 gbs Counter({(0.25, 0.5): 10, (0.9, 1.5): 1})
+U3 gbp Counter({(0.2, 0.5): 10, (0.85, 1.38): 1})
+All 94 vias and four J1 plated slots align with land flashes on all copper layers within 0.0008 mm
+Repeated isolated pad label U6 10 unconnected-(U6-ITIMER-Pad10)_1 unconnected-(U6-ITIMER-Pad10)
+Repeated isolated pad label J2 MP unconnected-(J2-TAB-PadMP)_1 unconnected-(J2-TAB-PadMP)
+Pin/net audit 280 plotted pin identities versus 280 schematic. Missing set()
+Paste flash centers coincide with copper except U2 and U6 split openings. Four U6 L regions, four 0.28 x 1.06 bar openings and ten U7 0.25 x 0.70 openings.
+U1 U3 U6 U7 U8 MK1 J1 J2 mask flash center sets checked against copper. J1 has two additional NPTH locator openings.
+66 footprints compared against transformed Fab layer outlines. Only J2 offset from nominal body center by 0.45 mm. CPL uses J2 body center.
+F1 matches 83 source winding segments, 0.16 mm tracks, two 0.94 x 0.60 lands, two 1.14 x 0.80 coverlay openings.
+Reimported placement and BOM. Reference sets agree, centers within 0.00001 mm of modeled Fab centers. No vendor rotation offsets applied.
+J1 has 16 contact labels on 12 unique paste sites, two 0.60 x 1.40 and two 0.60 x 1.70 plated slots.
+U6 quasi-static OVLO trip 5.26248009 5.49081553 V. TI SLVSFC9C p9, 0.1% plus 60 K x 25 ppm/K per leg.
+U6 quasi-static OVLO reset 4.78614555 5.01076911 V. TI SLVSFC9C p9, 0.1% plus 60 K x 25 ppm/K per leg.

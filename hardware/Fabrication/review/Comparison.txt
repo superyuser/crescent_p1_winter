@@ -1,0 +1,21 @@
+Crescent P1 21F   /   3 assembled rigid prototypes
+
+Compared with the three-board 21E fabrication package, before any vendor review.
+
+The only main-board source addition is a group of 10 filled polygons on F.SilkS.
+Removing this block reproduces the 21E PCB file byte for byte. The schematic,
+project settings and F1 PCB source also match. No footprints or routes moved.
+
+12 of 13 rigid plots and drills and all 3 F1 plots match after removal of
+creation timestamps and newline normalization. The front silkscreen Gerber
+has 10 additional regions. All previous primitives match, including Bubble.
+The aperture dimensions, coordinates and component attributes were compared.
+
+The BOM and corrected CPL match 21E byte for byte, as do the 280 unique plotted
+pin checks, component center table, static divider calculations and three-board
+sourcing table. R14 remains 39.2 kohm and R15 remains 11.3 kohm.
+The three boards require 87 top and 111 bottom placements, 198 total before
+attrition. C17 and C18 remain unpopulated with the four paste apertures removed.
+The J2 body offset remains 0.45 mm. U1, U8 and MK1 remain scheduled for assembly.
+
+Read USB.md before release. The 21D transient fault concern is unchanged.

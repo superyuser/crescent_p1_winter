@@ -1,0 +1,8 @@
+280 Largest error from 90 Ω is 7.50 Ω.
+290 Largest error from 90 Ω is 5.35 Ω.
+295 Largest error from 90 Ω is 4.29 Ω.
+300 Largest error from 90 Ω is 3.25 Ω.
+305 Largest error from 90 Ω is 2.74 Ω.
+310 Largest error from 90 Ω is 3.83 Ω.
+320 Largest error from 90 Ω is 5.98 Ω.
+PASS · two profiles, all grid cells, four reference buttons, seven widths

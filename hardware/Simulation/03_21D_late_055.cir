@@ -1,0 +1,53 @@
+Crescent P1 21D / 3R3 | single live fault sensitivity | current trip paths omitted
+* Prescribed ramp at U6 IN. Light load. OVLO only, no breaker or fast trip.
+* Late trip and assumed switch decay. No hardware validation.
+* Probe V(u1_vbus) V(u6_out) V(chg_in) I(Vsense).
+.param Tresp=2.4u SlopeUs=0.055
+.param Vpre=5.49071553 Rusb=3.3
+.param  Tedge=5n  Vtrip=5.49081553
+.param Ron=28.3m
+.param Tcross={2u+(Vtrip-Vpre)*1u/SlopeUs}
+.param Toff={Tcross+Tresp}
+.param Tstop={Toff+320u}
+.param Cadd=4.7u
+Vpin vbus_raw 0 PWL(0 {Vpre} 2u {Vpre} {2u+(9-Vpre)*1u/SlopeUs} 9)
+* Conductance decays exponentially after Toff. Tedge is an assumed time constant.
+Vctrl ctrl 0 PWL(0 0 {Toff} 0 {Toff+20*Tedge} 20)
+Bpass vbus_raw xpass I=exp(-V(ctrl))*max(0,V(vbus_raw)-V(xpass))/{Ron}
+Vsense xpass u6_out 0
+R8 chg_in ce 47k
+R29 ce 0 47k
+* Approximate D3 only for negative excursions. Forward model uncalibrated.
+D3 0 u6_out genericD
+.model genericD D(Is=3u N=1.1 Rs=0.08)
+* USB_5V distribution, estimated trace R and assumed loop L / ESR / ESL.
+* 1p stands in for an unpopulated capacitor. Cadd is EFFECTIVE capacitance.
+* Change Cfive and Ceight separately for a DC bias study.
+.param Cfive=2.2u Ceight=10u Lfactor=1
+Cstray u6_out 0 100p
+Lmount u6_out cx 0.8n
+Rmount cx cy 20m
+Clocal cy 0 {Cadd}
+Rto5 u6_out a5 28m
+Lto5 a5 chg_in {11n*Lfactor}
+L5 chg_in x5 0.8n
+R5esr x5 y5 20m
+C5 y5 0 {Cfive}
+Rto1 chg_in a1 {0.032+Rusb}
+Lto1 a1 u1_vbus {7n*Lfactor}
+Rto8 u1_vbus a8 6.5m
+Lto8 a8 c8pad {2n*Lfactor}
+L8 c8pad x8 1n
+R8esr x8 y8 15m
+C8 y8 0 {Ceight}
+.options reltol=1e-5 abstol=1e-11 vntol=1e-7 method=gear
+.save v(u1_vbus) v(u6_out) v(chg_in) v(ce) i(Vsense)
+.tran 5n {Tstop} 0 10n
+.meas tran CEpk MAX V(ce)
+.meas tran Voutpk MAX V(u6_out)
+.meas tran Voutmin MIN V(u6_out)
+.meas tran Vchgpk MAX V(chg_in)
+.meas tran U1pk MAX V(u1_vbus)
+.meas tran Ipk MAX I(Vsense)
+.meas tran U1_at_trip FIND V(u1_vbus) AT={Tcross}
+.end

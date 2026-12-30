@@ -1,0 +1,5 @@
+{
+ "board":{"design_settings":{"rules":{"min_track_width":0.15,"min_clearance":0.15,"min_copper_edge_clearance":0.35}}},
+ "net_settings":{"classes":[{"name":"Default","clearance":0.15,"track_width":0.16}],"meta":{"version":4}},
+ "meta":{"filename":"crescent_p1_winter_F1.kicad_pro","version":3}
+}

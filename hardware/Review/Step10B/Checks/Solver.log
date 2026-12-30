@@ -1,0 +1,35 @@
+Sweep.csv 1 P001 stack 89.29807451936891
+Sweep.csv 2 P001 calculator 88.35104625986965
+Sweep.csv 3 P002 stack 93.24901958710292
+Sweep.csv 4 P002 calculator 92.35228412702577
+Sweep.csv 25 P013 stack 84.37742176399203
+Sweep.csv 50 P025 calculator 92.24988775897997
+Sweep.csv 75 P038 stack 82.78178322124866
+Sweep.csv 100 P050 calculator 99.080213615168
+Sweep.csv 125 P063 stack 96.83247538159603
+Sweep.csv 150 P075 calculator 90.30235082334998
+Sweep.csv 175 P088 stack 87.65241474892824
+Sweep.csv 200 P100 calculator 98.19181006671592
+Sweep.csv 225 P113 stack 96.45372212505069
+Sweep.csv 250 P125 calculator 90.88358436378809
+Sweep.csv 275 P138 stack 89.081859832953
+Sweep.csv 300 P150 calculator 83.81033519776256
+Sweep.csv 325 P163 stack 81.67989234840248
+Sweep.csv 350 P175 calculator 89.65702370299508
+Sweep.csv 375 P188 stack 88.21202194515527
+Sweep.csv complete 380
+Convergence.csv 1 P001 stack 89.15157384318726
+Convergence.csv 2 P001 stack 89.24993806593208
+Convergence.csv 3 P001 stack 89.28248608652086
+Convergence.csv 4 P001 stack 89.29807451936891
+Convergence.csv 25 P002 calculator 92.20360334895135
+Convergence.csv 50 P003 rect 89.05525129916026
+Convergence.csv 75 P002 stack 93.2590456780555
+Convergence.csv complete 76
+Pitch.csv 1 X001 stack 93.8010632543965
+Pitch.csv 2 X001 calculator 92.81522394947386
+Pitch.csv 3 X002 stack 92.02023091581502
+Pitch.csv 4 X002 calculator 91.01277323484142
+Pitch.csv 25 X013 stack 84.9314700935146
+Pitch.csv 50 X025 calculator 90.32080941850185
+Pitch.csv complete 56

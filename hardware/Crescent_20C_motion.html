@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crescent 20C · Opening the pendant</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#153736;font:16px/1.48 system-ui, sans-serif}main{max-width:1230px;margin:auto;padding:28px 4vw}header,section,.row,.label,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}header{padding-bottom:14px;border-bottom:1px solid #b4c0b8}header,small,.label{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}header span{color:#8b4028}h1{font:normal clamp(35px,5vw,55px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:24px 0 8px}p{margin:0 0 16px}.intro{color:#426462}.panel{background:#112f33;border-radius:12px;padding:18px 20px 12px;color:#f4f8f1;min-width:0}.layout{display:grid;grid-template-columns:1.12fr 1fr;gap:15px}svg{display:block;width:100%;stroke-linejoin:round;stroke-linecap:round}.label{min-height:35px;color:#bcdbcf;flex-wrap:wrap}.panel p{font-size:13px;color:#c7dfd6;border-top:1px solid #446163;margin:0;padding:10px 0 2px}.chip{border:1px solid #577576;background:transparent;color:white;padding:6px 10px;font-size:12px}.chip[aria-pressed=true]{color:#0c3435;background:var(--wire);border-color:var(--wire)}button{font:600 14px system-ui;border:1px solid #99b4ac;color:#163c38;background:#fffef8;cursor:pointer;border-radius:6px;padding:8px 14px}button:hover{filter:brightness(.93)}nav{gap:4px}output{font:normal 28px Georgia,serif;min-width:113px;font-variant-numeric:tabular-nums}input{accent-color:#146553;width:100%}.controls{border:1px solid #b4c7bd;background:#fdfdf9;padding:14px 18px;border-radius:10px;display:grid;grid-template-columns:auto minmax(10px,1fr) auto;gap:14px;align-items:center;margin:22px 0 15px}label{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center}small{display:block;color:#42665b}aside{border-left:3px solid #d58144;padding:10px 15px;font-size:14px;background:#efebe0;margin-top:20px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0}.stats div{border-left:1px solid #95aba0;padding-left:14px}.stats strong{font:normal 26px Georgia;display:block;margin-top:5px}footer{color:#506663;font-size:13px;margin:16px 0}svg text{font-family:system-ui,sans-serif;font-size:11px;fill:#e6eeec;letter-spacing:.1px}.title{font:600 11px ui-monospace,monospace;letter-spacing:1px}.ctrl{display:flex;gap:6px}.delta{color:#225a50} @media(max-width:810px){.layout{grid-template-columns:1fr}.controls{grid-template-columns:auto 1fr;padding:12px}.ctrl{grid-column:span 2}.ctrl button{flex:1}.stats{grid-template-columns:1fr 1fr;row-gap:19px}header{font-size:10px}label{display:block}.panel{padding:12px}.label{font-size:11px;flex-wrap:wrap;gap:6px}nav{flex-wrap:wrap}.stats strong{font-size:22px}.stats div{padding-left:9px}}@media print{*{print-color-adjust:exact}main{padding:0}}
+</style>
+<main>
+<header><b>C R E S C E N T &nbsp; / &nbsp; P1 · 20C</b><span>Assembly study · millimetres</span></header>
+<h1>Opening the pendant</h1>
+<p class="intro">Lift the lid straight up. Each bend rolls toward its anchors as the vertical span grows. The two wires stay the same length.</p>
+<div class="controls"><output id="lift" for="slider">3.00 mm</output><label><small>Lid lift</small><input type="range" min="0" max="6" step=".05" value="3" id="slider"></label><div class="ctrl"><button data-h="0">Closed</button><button data-h="3">Halfway</button><button data-h="6">Open</button></div></div>
+<div class="layout">
+<div class="panel">
+<div class="label">Side section · <span id="xval"></span><nav><button style="--wire:#ff9c71" class="chip" data-i="0" aria-pressed="true">Lead 1</button><button style="--wire:#77d6ff" class="chip" data-i="1" aria-pressed="false">Lead 2</button></nav></div>
+<svg id="side" viewBox="0 0 470 378" role="img" aria-label="Wire cross section between the guide on the board and the moving antenna"></svg>
+<p id="explain"></p>
+</div>
+<div class="panel">
+<div class="label">Board view · both loops <span>+Y ↑</span></div>
+<svg id="plan" viewBox="0 0 470 423" role="img" aria-label="Projected paths from TP10 and TP11 to A1 and A2"></svg>
+<p>Orange connects TP10 to A1. Blue connects TP11 to A2. The upper and lower legs overlap in this projection.</p>
+</div></div>
+<div class="stats"><div><small>Lead 1 path</small><strong>17.50 mm</strong></div><div><small>Lead 2 path</small><strong>27.31 mm</strong></div><div><small>Rolling radius</small><strong>1.40 mm</strong></div><div><small>Shift per bend</small><strong class="delta" id="shift"></strong></div></div>
+<aside><b>Bench check</b> &nbsp; Remove both screws, support the board and keep the lid level. Stop at 6 mm or at the first sign of wire tension. Watch both bends return toward C8 without crossing. Use an inert pack and unpowered hardware.</aside>
+<footer>Modeled wire OD 0.16 mm maximum. Sections show the designed route with simplified surrounding solids. Path lengths run between modeled endpoints. Determine cut and strip lengths on a fixture. The slider follows the prescribed motion in both directions. It cannot predict slack, friction, springback, fatigue or adhesion.</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),slider=$('#slider'),colors=['#ff9c71','#77d6ff'],r=1.3999,lo=8.8102;
+let idx=0;
+const text=(x,y,t,anchor='start',fill='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" style="fill:'+fill+'">'+t+'</text>';
+const grid='<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#376166"/></pattern></defs><rect width="470" height="410" fill="url(#grid)"/>';
+function draw(){
+ const h=+slider.value,hi=11.61+h,j=[-5.5,-4.95][idx]-h/2,xx=v=>38+26*(v+14),zz=z=>345-26*(z-7.2);
+ $('#lift').value=h.toFixed(2)+' mm';$('#shift').textContent=(h/2).toFixed(2)+' mm';
+ $('#xval').textContent='X '+(idx?'−6.35':'−7.50');
+ const block=(y1,z1,y2,z2,color)=>'<rect x="'+xx(y1)+'" y="'+zz(z2)+'" width="'+(y2-y1)*26+'" height="'+(z2-z1)*26+'" fill="'+color+'"/>';
+ let s=grid+block(-14.1,6.85,-.48,8.4602,'#396a5d')+text(49,364,'Main PCB  ·  fixed');
+ s+=block(-9.995,8.46,-8.825,8.61,'#82c4b9')+block(-9.835,8.61,-8.985,9.02,'#75b99c')+text(xx(-9.41),zz(8.05),'Guide','middle');
+ if(!idx)s+=block(-3.665,8.46,-1.515,9.96,'#57747a')+text(xx(-2.59),zz(9.1),'C8','middle');
+ const Z=h+12.2;
+ s+='<path transform="translate(402 '+zz(0)+') scale(26 -26)" fill="#dbd5c3" d="M-14.1 '+(Z-.45)+'h2.55v.45h10.50v-.45h.57v.45l-.23 1H-12.08Q-12.4 '+(Z+1)+' -12.4 '+(Z+.68)+'v-.13h-1.7Z"/>';
+ s+=text(xx(-6.3),zz(Z+.36),'Front lid  ·  '+h.toFixed(2)+' mm lift','middle','#264646');
+ s+=block(-11.3,Z-.1205,-1.3,Z,'#f5b150')+block(idx?-11.3:-9.6,Z-.2105,-1.3,Z-.1205,'#dae7e7');
+ let top=idx?-9.56:-9.42,bottom=idx?-12.24:-10.96;
+ let d='M'+xx(bottom)+' '+zz(lo)+'H'+xx(j)+'a'+(26*r)+' '+(26*r)+' 0 0 0 '+(26*r)+' '+(-26*r)+'v'+(-26*h)+'a'+(26*r)+' '+(26*r)+' 0 0 0 '+(-26*r)+' '+(-26*r)+'H'+xx(top);
+ if(!idx){let f=1.394125954*26; d+='a'+f+' '+f+' 0 0 1 -15.34 -3.406a'+f+' '+f+' 0 0 0 -15.34 -3.406';s+=block(-10.925,Z-.4205,-10.275,Z-.093,'#ccb687')}
+ let k=idx?-9:-9.12,half=idx?.38:.26;
+ s+=block(k-half,11.43+h,k+half,11.9895+h,'#79bb9e');
+ s+='<path d="'+d+'" fill="none" stroke="'+colors[idx]+'" stroke-width="4.16"/>';
+ s+=text(450,zz((hi+lo)/2)+4,'Rolling bend','end',colors[idx])+'<path d="M'+(xx(j+r)+6)+' '+zz((hi+lo)/2)+'H365" fill="none" stroke="'+colors[idx]+'" stroke-dasharray="3 4"/>';
+ s+=text(43,zz(Z+1)-13,'+Z ↑')+text(445,364,'+Y →','end');
+ $('#side').innerHTML=s;
+ $('#explain').textContent=idx?'Lead 2 turns sideways toward A2 at the top. The board end turns toward TP11. Both tails leave this section.':'A1 is on the lid. The lower tail turns sideways to TP10. Green blocks mark the soft strain relief.';
+ const px=x=>353+29*x,py=y=>10-29*y;
+ let p=grid.replaceAll('grid','plan-grid')+'<g transform="translate(353 10) scale(29 -29)"><rect x="-11.7" y="-14.1" width="14.9" height="13.8" rx=".46" fill="#265349"/><rect x="-5.55" y="-14.1" width="8.75" height="11.43" fill="#47656b"/><rect x="-8.17" y="-3.665" width="1.4" height="2.15" fill="#788c89"/><rect x="-11.7" y="-10.71" width="1.7" height="2.6" fill="#667b7b"/><path d="M-6.3 -11.3H3.2V-1.3H-8.1L-8.5 -1.7V-9.6H-6.65Q-6.3 -9.6 -6.3 -9.95Z M-4.45 -7.5V-6.4Q-4.45 -6.05 -4.1 -6.05H-2.6Q-2.25 -6.05 -2.25 -6.4V-7.5Q-2.25 -7.85 -2.6 -7.85H-4.1Q-4.45 -7.85 -4.45 -7.5Z" fill-rule="evenodd" stroke="#d3c9ac" stroke-width=".04" fill="#192f42" fill-opacity=".5"/><rect x="-8.09" y="-9.995" width="2.33" height="1.17" fill="#45817f" stroke="#92d4c0" stroke-width=".045"/>';
+ for(let i=0;i<2;i++){
+  let tx=[-7.5,-6.35][i], y=[-12.36,-13.64][i], b=[-5.5,-4.95][i]-h/2+r, ax=i?-3.35:-7.5,ay=i?-6.95:-10.6;
+  p+='<rect x="-9.71" y="'+(y-.38)+'" width="1.02" height=".76" fill="#cfB17b"/><rect x="'+(ax-.47)+'" y="'+(ay-.3)+'" width=".94" height=".60" fill="#cfb17b"/>';
+  p+='<path d="M-9.2 '+y+'H'+(tx-1.4)+'a1.4 1.4 0 0 1 1.4 1.4V'+b+(i?'V-9.56a1.5 1.5 0 0 1 3 0V-6.95':'V-10.6')+'" stroke="'+colors[i]+'" fill="none" stroke-width=".16"/><circle cx="'+tx+'" cy="'+b+'" r=".16" fill="'+colors[i]+'"/>';
+ }
+ p+='</g>'+text(136,88,'C8','middle')+text(37,285,'SW3','middle')+text(354,370,'U1','middle')+text(340,101,'Laird backing','middle')+text(62,372,'TP10','end')+text(62,410,'TP11','end')+text(155,335,'A1','middle')+text(282,217,'A2')+text(146,256,'Guide','middle','#b5e7d3')+text(400,33,'+X →');
+ $('#plan').innerHTML=p;
+}
+for (const b of document.querySelectorAll('[data-h]'))b.onclick=()=>{slider.value=b.dataset.h;draw()};
+for (const b of document.querySelectorAll('[data-i]'))b.onclick=()=>{idx=Number(b.dataset.i);for(const a of document.querySelectorAll('[data-i]'))a.setAttribute('aria-pressed',a===b);draw()};
+slider.oninput=draw;draw();
+</script></html>

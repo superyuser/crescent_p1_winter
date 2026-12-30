@@ -1,0 +1,40 @@
+Crescent P1 A6.3B-T   /   06C   /   25 December 2026   /   KiCad 10.0.8
+
+06B source ZIP  514a58bcd76e024a17f9a0b5b44e0467e54677f636795aebd44aa6e7a9c60213
+06B PCB         e4ebc5adc5cd2d5b1859af808992707b9f1364e105d66f5cbf79ea9bb4f03f30
+06C PCB         71c0b485ea0efbb8d0b86f657694578a21dd55f3eb0d852618dfa1d800bae528
+
+Design and sourcing
+All 95 schematic nets match by net name and all 274 reference/pin assignments.
+78 placed board references are retained. 67 BOM rows, 47 MPNs and 66 placements.
+All positions, rotations and sides match. Only U3 and J1 change footprint IDs.
+M1 remains manual. No changes to MPNs, catalog codes, project or rule files.
+06B buy list    37b99554254d191848b693d8e2d4b39cc765da45808c387566ee2588d68ae330
+
+Verification
+KiCad ERC and PCB DRC returned no active findings. Zero unconnected items
+or parity discrepancies after saving refilled zones and reopening the board.
+The inherited ignored checks are unchanged. See Review/ERC.json and DRC.json.
+13 segments adjusted and one via moved. No net reassignments. Every route
+object on D_P, D_N, USB_MCU_P, USB_MCU_N, CC1 and CC2 matches 06B.
+Route_changes_mm.csv lists each modified segment and via in KiCad coordinates.
+
+Layer_comparison.csv compares 11 Gerbers and both drill files, excluding creation
+timestamps. Unchanged plots are Edge.Cuts, both silkscreens, F.Paste and NPTH.
+All copper layers include the changed plated tabs. Both mask layers change at
+J1. B.Mask and B.Paste change at U3. The plated file changes at the two front
+slots and the TEMP_SAFE via. No release plots are included.
+
+U3_plotted_features_mm.csv reads B.Cu, B.Mask and B.Paste at each pad position.
+The X dimension is land length. Paste fraction includes the rounded corners.
+No via drill overlaps U3 paste. Independent apertures match lead centers.
+J1_plotted_slots_mm.csv links the four plated G85 slots to four-layer copper,
+both mask layers and the absence of paste at the slot centers. Nominal annulus
+uses the pad and drill centerlines. Export rounding is within 0.001 mm on all
+slot lengths. The two nearest features at the moved via are 0.255 mm apart
+on copper and 0.605 mm apart between hole edges. These are drawing distances.
+Track and via columns exclude zone fills and other pads. KiCad DRC includes
+filled zones. Supplier process margins remain separate.
+
+See Board_STEP.txt and Fit.txt for the refreshed mechanical gauges.
+No new hardware testing, production approval or physical fit is implied.

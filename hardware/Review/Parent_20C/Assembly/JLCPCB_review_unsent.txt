@@ -1,0 +1,16 @@
+Subject — Pre-order DFM review for two-sided PCBA, TI DLH0010A and HRO TYPE-C-31-M-12
+
+Hello JLCPCB engineering team,
+
+Please advise on a four-layer, nominal 1.6 mm rigid FR-4 board using JLC04161H-7628, 1 oz outer copper, 0.5 oz inner copper, and Standard assembly on both sides. We are reviewing Crescent 06C for manufacturability.
+
+1. U3 is BQ25185DLHR, C19725033, TI DLH0010A WSON on the bottom. Please confirm 0.25 × 0.50 mm copper at 0.40 mm pitch, 2.10 mm between rows, 0.15 mm drawn gaps and 1:1 mask. Can you retain individual mask dams? Please confirm the final mask opening and any finish or mask color conditions.
+2. U3 has independent 0.20 × 0.50 mm paste apertures. The 0.90 × 1.50 mm ground pad uses one 0.85 × 1.38 mm paste opening with no open via under it. Please confirm the foil thickness and send the stencil preview showing any aperture or registration adjustments before approval. Please flag if the copper should instead use TI's 0.20 mm width and whether that width can be approved on this stack.
+3. On top, TPS259474LRPWR C2864845 uses TI RPW0010A with four L-shaped paste regions and two 0.28 × 1.06 mm apertures per IN and OUT bar. On bottom, DRV2603RUNR C75424 uses RUN0010A with ten 0.25 × 0.70 mm apertures. Please confirm that CAM preserves these features or identify changes.
+4. Please confirm the mechanical drawing for the supplied lot of HRO TYPE-C-31-M-12 C165948. We use two front plated slots 0.60 × 1.40 mm and two rear slots 0.60 × 1.70 mm with 0.20 mm nominal rings. Confirm finished tolerances, 8.64 mm span, 4.18 mm between rows and two Ø0.65 mm NPTH locators on 5.78 mm centers. Please include soldering all four grounded shell tabs in the quote.
+5. Please check the 0.92 mm nominal U7 to R17 body gap and the 0.615 mm U2 WSON to R3 gap for placement and rework. Confirm whether spacing changes or panel tooling are required. Please keep the top acoustic port of CMM-4030DT-261075-TR unobstructed.
+6. Please quote quantities for five and ten boards separately, including assembly attrition and minimum loading quantities. Please confirm stock and date codes for Same Sky CMM-4030DT-261075-TR C22392403, a discontinued item. We require this exact non-L version. Confirm dry storage and reflow handling. Please check C75424 supply for the full batch.
+7. Please confirm current price, minimums and warehouse arrival estimates for MDBT50Q-1MV2 C5118826, TLV7042DDFR C2867856, RG1608N-393-W-T1 C2093726 and RG1608N-1132-W-T1 C1721078. Keep the chip antenna version and both 0.05%, 10 ppm/K grades.
+8. Please confirm UNI-ROYAL 0402WGF330KTCE C270612 and provide the manufacturer's single-pulse and repetitive-pulse curves if available. Please do not substitute or start production.
+
+Thank you.

@@ -1,0 +1,23 @@
+103 valid solids
+Pairs 287 clashes []
+D1_Rod [('D1_Rod', 'D1', 0.3), ('D1_Rod', 'Motor_wire_1', 0.245), ('D1_Rod', 'Motor_wire_2', 0.245), ('D1_Rod', 'M1_VZ3_body', 0.27646), ('D1_Rod', 'Rear_07B', 0.065), ('D1_Rod', 'YDL_601020', 1.35)]
+D2_Rod [('D2_Rod', 'D2', 0.3), ('D2_Rod', 'Motor_wire_1', 0.248241), ('D2_Rod', 'Motor_wire_2', 0.248241), ('D2_Rod', 'M1_VZ3_body', 2.614871), ('D2_Rod', 'Rear_07B', 0.065), ('D2_Rod', 'YDL_601020', 0.79)]
+Rotor_keepout [('Rotor_keepout', 'Front_07B', 0.649877), ('Rotor_keepout', 'Rear_07B', 0.4), ('Rotor_keepout', 'U7', 0.7), ('Rotor_keepout', 'PCB_1p6102', 1.6)]
+M1_VZ3_body [('M1_VZ3_body', 'M1_Solder_2', 0.2), ('M1_VZ3_body', 'D1', 0.35), ('M1_VZ3_body', 'Rear_07B', 0.184951), ('M1_VZ3_body', 'Front_07B', 0.281144), ('M1_VZ3_body', 'U7', 0.5)]
+Motor_wire_1 [('Motor_wire_1', 'YDL_601020', 0.555), ('Motor_wire_1', 'Rear_07B', 0.811367), ('Motor_wire_1', 'Motor_wire_2', 1.25), ('Motor_wire_1', 'M1_VZ3_body', 0.974293)]
+Motor_wire_2 [('Motor_wire_2', 'YDL_601020', 0.555), ('Motor_wire_2', 'D1', 0.315), ('Motor_wire_2', 'PCB_1p6102', 0.325), ('Motor_wire_2', 'Rear_07B', 0.811367), ('Motor_wire_2', 'M1_VZ3_body', 0.525)]
+J1 [('J1', 'Front_07B', 0.3), ('J1', 'Rear_07B', 0.3)]
+Insulation_015 [('Insulation_015', 'U8', 0.55), ('Insulation_015', 'U3', 0.85), ('Insulation_015', 'U2', 0.85)]
+P1_Positive [('P1_Positive', 'Front_07B', 0.915304), ('P1_Positive', 'Rear_07B', 0.275)]
+P2_Negative [('P2_Negative', 'Front_07B', 1.395147), ('P2_Negative', 'Rear_07B', 0.275)]
+P3_NTC [('P3_NTC', 'Front_07B', 1.854742), ('P3_NTC', 'Rear_07B', 0.275)]
+MK1 [('MK1', 'Front_07B', 1.02), ('MK1', 'Mic_Foam', 0.0)]
+PCB_1p6102 [('PCB_1p6102', 'Front_07B', 0.2), ('PCB_1p6102', 'Rear_07B', 0.0)]
+U1 [('U1', 'Front_07B', 0.759914)]
+D3 [('D3', 'Rear_07B', 0.45)]
+C7 [('C7', 'Front_07B', 2.2398)]
+R18 [('R18', 'Rear_07B', 0.705)]
+Optical D1 [('M1_VZ3_body', 0.0), ('Motor_wire_1', 0.0), ('Motor_wire_2', 0.0), ('Front_07B', 0.0), ('Rear_07B', 0.0), ('M1_Seat_PSA', 0.0)]
+Optical D2 [('Motor_wire_1', 0.0), ('Motor_wire_2', 0.0), ('Front_07B', 0.0), ('Rear_07B', 0.0)]
+Mic path
+PASS

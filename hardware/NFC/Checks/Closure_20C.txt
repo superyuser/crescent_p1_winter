@@ -1,0 +1,9 @@
+All 21 moving rigid parts except the front shell pass the full swept bounding-box check against 97 fixed parts. Touch allowed.
+07B closure results inherited for unchanged interfaces. Pocket removes material. Added crown begins at Z 12.6 and stays above fixed hardware.
+Swept board-side guide, stakes, joint and capacitor boxes are clear of front shell over 0–6 mm.
+lift 0.00 wire pair 0.99000. Lead 1 to guide / C8 / U1 / backing 0.12000 0.37204 1.87000 0.28366. Lead 2 0.12000 0.34000 0.66980 0.26157
+lift 1.50 wire pair 0.99000. Lead 1 to guide / C8 / U1 / backing 0.12000 1.11715 1.87000 0.28366. Lead 2 0.12000 0.69421 0.72000 0.26157
+lift 3.00 wire pair 0.99000. Lead 1 to guide / C8 / U1 / backing 0.12000 1.86445 1.87000 0.28366. Lead 2 0.12000 1.37809 0.72000 0.26157
+lift 4.50 wire pair 0.99000. Lead 1 to guide / C8 / U1 / backing 0.12000 2.61274 1.87000 0.28366. Lead 2 0.12000 2.10467 0.72000 0.26157
+lift 6.00 wire pair 0.99000. Lead 1 to guide / C8 / U1 / backing 0.12000 3.36155 1.87000 0.28366. Lead 2 0.12000 2.84272 0.72000 0.26157
+Fitted positions only. Wires follow prescribed bends. Screws removed, lid held level.

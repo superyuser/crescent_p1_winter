@@ -1,0 +1,14 @@
+Crescent 20B compared with 20A, 28 December 2026
+Identical SHA256 a5539a1bdc960ec37d1f17c9e6bcd59bfcee36327a0388fabe5c4b86cbee0d1b Crescent_P1_A6.kicad_pcb
+Identical SHA256 cbd108f128d1da41afa6a17555bde211826d5e28b240c0908fd4fd277879a827 Crescent_P1_A6.kicad_pro
+Identical SHA256 c755b321a070123d0d27aad8f0f8104aff6c17a527f977fe43906a1bbb82990c Crescent_P1_A6.kicad_dru
+Identical SHA256 3a8479162afc03aaf2c002919eab6c4ffad5b1a75a41fa0935b20399f7a7631c Mechanical/CAD/Crescent_07B.step
+Identical SHA256 ef75800705a33f8891eba19b8d2a8b74158755a7e181fb580f4a0dc051b95304 NFC/Flex/Winding_mm.csv
+Identical SHA256 ca590364887f422154ff6a6fb55caddcdb5d9f68e608192962e9e62c6ac40d77 NFC/Flex/F1.kicad_pro
+Mechanical, Assembly and NFC/Firmware source trees unchanged.
+Main schematic changes limited to date, revision and NFC panel note.
+Unchanged F1 gr_line records 8
+Unchanged F1 segment records 83
+Unchanged F1 pad records 2
+Gerber check, two 1.14 x 0.80 coverlay apertures, R0.22. Centers match A1 and A2.
+Rendered F.Cu, F.Mask, Edge.Cuts unchanged by adding the 3D ferrite. KiCad 10 uses two logical sides. Order F.Cu only.

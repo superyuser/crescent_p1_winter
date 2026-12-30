@@ -1,0 +1,7 @@
+/* nRF52840 development kit only. Do not use a DK image on Crescent. */
+&nfct {
+    status = "okay";
+};
+&uicr {
+    /delete-property/ nfct-pins-as-gpios;
+};

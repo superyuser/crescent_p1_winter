@@ -1,0 +1,14 @@
+# Retain the exact bytes of CAD files, shop data and archived results.
+* -text
+*.md text eol=lf
+*.kicad_pcb diff
+*.kicad_sch diff
+*.kicad_sym diff
+*.kicad_mod diff
+*.sh text eol=lf
+*.step binary
+*.stl binary
+*.npz binary
+*.pdf binary
+*.zip binary
+*.png binary

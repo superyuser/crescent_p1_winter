@@ -1,0 +1,4 @@
+requirement,R14_relation,boundary_ohm
+rise_min_above_5.5,>,41482.3449213
+fall_min_above_5.5,>,46742.31721342
+rise_max_at_most_5.5,<=,39284.35958437

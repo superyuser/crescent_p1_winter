@@ -1,0 +1,7 @@
+{'profile': 'stack', 'grid_min_ohm': np.float64(77.33252058163275), 'grid_max_ohm': np.float64(104.22841455531487), 'grid_in_window': 159, 'dZ_per_10um_width_fixed_gap': -1.3144173672477066, 'dZ_per_10um_gap_fixed_width': 0.8997724093496728, 'dZ_per_10um_width_fixed_pitch': -2.2139651828066746, 'both_in_window': 154}
+{'profile': 'calculator', 'grid_min_ohm': np.float64(76.43050821901548), 'grid_max_ohm': np.float64(103.20750739014073), 'grid_in_window': 159, 'dZ_per_10um_width_fixed_gap': -1.2857301945073232, 'dZ_per_10um_gap_fixed_width': 0.9111092368068725, 'dZ_per_10um_width_fixed_pitch': -2.196613905369027, 'both_in_window': 154}
+P001 stack mesh delta 0.009542746047628725 domain delta -0.006849387452362521
+P001 calculator mesh delta 0.009255143039965219 domain delta -0.006758240487414469
+P002 stack mesh delta 0.01002609095257867 domain delta -0.007438147985112664
+P002 calculator mesh delta 0.0097402953312411 domain delta -0.007359200273896249
+PASS

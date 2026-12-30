@@ -1,0 +1,1 @@
+NDEF encoder PASS. 33 bytes. Decoded short URI https://example.invalid/crescent/A01

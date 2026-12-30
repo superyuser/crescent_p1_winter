@@ -1,0 +1,18 @@
+Reopened separate NFC and full STEP assemblies 13 116 named leaves.
+Lid_PSA                Z 11.7000 ... 11.7500
+F1_PI                  Z 11.6750 ... 11.7000
+F1_Cu                  Z 11.6570 ... 11.6750
+F1_Coverlay            Z 11.6295 ... 11.6570
+Laird_MHLL6060-300     Z 11.5395 ... 11.6295
+Joint_A1               Z 11.3295 ... 11.6570
+Joint_A2               Z 11.3295 ... 11.6570
+Joint_TP10             Z 8.4602 ... 8.8602
+C17_envelope           Z 8.4602 ... 9.1602
+Joint_TP11             Z 8.4602 ... 8.8602
+C18_envelope           Z 8.4602 ... 9.1602
+Lead_1                 Z 8.7315 ... 11.4195
+Lead_2                 Z 8.6836 ... 11.4195
+Reimported U1 to Laird, lead 2 to Laird and lead 2 to U1 distances agree.
+KiCad component export matches assembled backing incl. both openings. F1 local Z 0.0705 to 0.1605 mm.
+Re-exported winding and fitted winding agree on bounds and volume.
+Layer User.1 and 1:1 DXF match at all 16 vertices, with the F.Cu face visible.

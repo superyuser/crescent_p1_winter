@@ -1,0 +1,7 @@
+All four J1 shield slots overlap the main ground polygon on each plane.
+P max bend 45.0
+N max bend 45.0
+U5.2 ground via length 1.004779220613581
+A D- longer by mm 4.38714060579392
+B D- longer by mm 0.09074699539928588
+Whole board data vias {'/D_P': (110.6, 103.37), '/D_N': (110.6, 102.57)}

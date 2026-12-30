@@ -1,0 +1,14 @@
+(version 1)
+# Standard minimum for routed copper. Net classes retain 0.15 mm clearance.
+(rule "Normal width"
+ (constraint track_width (min 0.15mm)))
+# Only short front fanout segments touching the U1 courtyard.
+(rule "Module fanout"
+ (layer "F.Cu")
+ (condition "A.Type == 'Track' && A.intersectsFrontCourtyard('U1')")
+ (constraint track_width (min 0.125mm)))
+# Only a track approaching a pad of U1.
+(rule "Module pad escape"
+ (layer "F.Cu")
+ (condition "(A.Type == 'Track' && B.Type == 'Pad' && B.memberOfFootprint('U1')) || (B.Type == 'Track' && A.Type == 'Pad' && A.memberOfFootprint('U1'))")
+ (constraint clearance (min 0.125mm)))

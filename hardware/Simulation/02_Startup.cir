@@ -1,0 +1,62 @@
+Crescent 21D R30=3R3 | attachment and startup | demand at 90 percent of controlled ramp
+* Plot I(Vport), I(Vsense), V(u6_out) and V(u1_vbus).
+* V(cap_ma) reads capacitor current numerically in mA.
+* 100 us connector edge. Approximate cable impedance. U6 enables at 0.5 ms.
+* R8 with R29 gives CE high when both series switches are open.
+* 5k at U1 is illustrative. U3 is a forced input load, not a charger simulation.
+* Launch = 0.90 during ramp. Change to 1.02 for delayed demand.
+* Ctim = C12. Cadd = C16. Replace each capacitance with effective C if known.
+* TI slew equation. Does not model source current limiting or real U6 startup.
+.param Ctim=4.7n Cadd=4.7u Launch=0.90 SrFactor=1 Rload=5000 Ron=28.3m
+.param Sr={SrFactor*2u/Ctim}
+.param Tramp={5/Sr}
+.step param Idraw list 25m 75m 80m 98m
+Vbus source 0 PWL(0 0 10u 0 110u 5)
+Vport source cable 0
+Rcable cable lead 250m
+Lcable lead vbus_raw 500n
+Rcin vbus_raw zin 30m
+C11 zin 0 1u
+Rdiv vbus_raw 0 50.5k
+Riq vbus_raw 0 11.7k
+Vcmd cmd 0 PWL(0 0 500u 0 {500u+Tramp} 5)
+Bpass vbus_raw xpass I=max(0,min(V(vbus_raw),V(cmd))-V(xpass))/{Ron}
+Vsense xpass u6_out 0
+R8 chg_in ce 47k
+R29 ce 0 47k
+Rsystem u1_vbus 0 {Rload}
+Vreq req 0 PWL(0 0 {500u+Tramp*Launch} 0 {550u+Tramp*Launch} 1)
+Bcharger chg_in 0 I={Idraw}*V(req)
+Bcap cap_ma 0 V=1000*(I(Vsense)-V(chg_in)/94000-V(u1_vbus)/{Rload}-{Idraw}*V(req))
+* USB_5V distribution, estimated trace R and assumed loop L / ESR / ESL.
+* 1p stands in for an unpopulated capacitor. Cadd is EFFECTIVE capacitance.
+* Change Cfive and Ceight separately for a DC bias study.
+.param Cfive=2.2u Ceight=10u Lfactor=1
+Cstray u6_out 0 100p
+Lmount u6_out cx 0.8n
+Rmount cx cy 20m
+Clocal cy 0 {Cadd}
+Rto5 u6_out a5 28m
+Lto5 a5 chg_in {11n*Lfactor}
+L5 chg_in x5 0.8n
+R5esr x5 y5 20m
+C5 y5 0 {Cfive}
+Rto1 chg_in a1 3.332
+Lto1 a1 u1_vbus {7n*Lfactor}
+Rto8 u1_vbus a8 6.5m
+Lto8 a8 c8pad {2n*Lfactor}
+L8 c8pad x8 1n
+R8esr x8 y8 15m
+C8 y8 0 {Ceight}
+.options plotwinsize=0 reltol=1e-5 abstol=1e-11 vntol=1e-7 method=gear
+.tran 0.25u 101m 0 0.5u
+.meas tran C11_portpk MAX I(Vport) FROM=0 TO=450u
+.meas tran Portpk_all MAX I(Vport)
+.meas tran Portpk_soft MAX I(Vport) FROM=500u TO=101m
+.meas tran U6pk MAX I(Vsense)
+.meas tran Cap_mid_mA AVG V(cap_ma) FROM={500u+0.25*Tramp} TO={500u+0.75*Tramp}
+.meas tran Rise1090 TRIG V(u6_out) VAL=0.5 RISE=1 TARG V(u6_out) VAL=4.5 RISE=1
+.meas tran Attach_Q INTEG I(Vport) FROM=0 TO=450u
+.meas tran Rail_final FIND V(u1_vbus) AT=100m
+.meas tran I_final FIND I(Vport) AT=100m
+.end

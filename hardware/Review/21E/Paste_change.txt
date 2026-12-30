@@ -1,0 +1,9 @@
+21E front stencil only. Omitted these DNP blocks from this prototype print. Reapply the exclusion on every replot.
+%TO.C,C18*%
+X89530000Y-113640000D03*
+X88570000Y-113640000D03*
+%TD*%
+%TO.C,C17*%
+X89530000Y-112360000D03*
+X88570000Y-112360000D03*
+%TD*%

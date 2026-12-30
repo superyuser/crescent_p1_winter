@@ -1,0 +1,8 @@
+Support,X,Y,Face,Radius_mm,Inner_radius_mm,Fraction_over_PCB
+Left,-11.45,0.04,Rear,0.68,0,1.0
+Stop1,-9.2,-15.94,Rear,0.9,0,1.0
+Stop1,-9.2,-15.94,Front,0.8,0,1.0
+Stop2,9.2,-15.94,Rear,0.9,0,1.0
+Stop2,9.2,-15.94,Front,0.8,0,1.0
+H1,-12.5,11.6,Front,1.8,1.05,1.0
+H2,12.5,11.6,Front,1.8,1.05,1.0

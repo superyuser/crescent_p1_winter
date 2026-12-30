@@ -1,0 +1,43 @@
+Concept only - ideal output ceiling, no delay or clamp dynamics, no MP5016 silicon model: 05_concept_nominal
+* Input stage already on, instantaneous reverse blocking. J1 after cable loss.
+* Assumed total path 100 milliohm plus trace. 98 mA forced U3 stress load.
+* Algebraic bound only. No startup, current limit, OVLO or thermal model.
+* U3 input load forced even at low line. 2.4 mA active only at USB pin. Constant capacitances.
+.param Rusb=3.3 Cadd=4.7u
+Vpin vbus_raw 0 PWL(0 5 100u 5 200u 5.50 400u 5.50 500u 4.4 1400u 4.4 1500u 5 1800u 5)
+Bpass vbus_raw xpass I=max(0,min(V(vbus_raw),4.906)-V(xpass))/.100
+Iusb u1_vbus 0 2.4m
+Iload chg_in 0 PWL(0 25m 200u 25m 250u 98m 1500u 98m 1550u 25m 1800u 25m)
+Vsense xpass u6_out 0
+R8 chg_in ce 47k
+R29 ce 0 47k
+* Approximate D3 only for negative excursions. Forward model uncalibrated.
+D3 0 u6_out genericD
+.model genericD D(Is=3u N=1.1 Rs=0.08)
+* USB_5V distribution, estimated trace R and assumed loop L / ESR / ESL.
+* 1p stands in for an unpopulated capacitor. Cadd is EFFECTIVE capacitance.
+* Change Cfive and Ceight separately for a DC bias study.
+.param Cfive=2.2u Ceight=10u Lfactor=1
+Cstray u6_out 0 100p
+Lmount u6_out cx 0.8n
+Rmount cx cy 20m
+Clocal cy 0 {Cadd}
+Rto5 u6_out a5 28m
+Lto5 a5 chg_in {11n*Lfactor}
+L5 chg_in x5 0.8n
+R5esr x5 y5 20m
+C5 y5 0 {Cfive}
+Rto1 chg_in a1 {0.032+Rusb}
+Lto1 a1 u1_vbus {7n*Lfactor}
+Rto8 u1_vbus a8 6.5m
+Lto8 a8 c8pad {2n*Lfactor}
+L8 c8pad x8 1n
+R8esr x8 y8 15m
+C8 y8 0 {Ceight}
+.options reltol=1e-5 abstol=1e-11 vntol=1e-7 method=gear
+.save v(u1_vbus) v(u6_out) i(Vsense)
+.tran 0.05u 1.8m 0 .1u
+.meas tran U1minimum MIN V(u1_vbus)
+.meas tran U1maximum MAX V(u1_vbus)
+.meas tran U6current MAX I(Vsense)
+.end

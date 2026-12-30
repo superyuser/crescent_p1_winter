@@ -1,0 +1,13 @@
+Crescent P1 21D   /   2 assembled rigid prototypes
+Verified against the saved 20C design and 21B fabrication archive.
+
+Only R14 and R15 have changed assembly data. The PCB diff contains only those parts' properties.
+All 82 PCB footprint records and 95 named nets compared. Pin groups and connectivity are unchanged.
+All 280 plotted pin identities and the pin readback table agree with 21B.
+13 rigid and 3 F1 files match 21B after filtering generator timestamps and normalizing line endings.
+The assembly CPL matches the previous center-corrected CPL byte for byte.
+The BOM has 46 distinct order codes. Both changes are Yageo 0603, 0.1%, 25 ppm/K.
+Each board has 29 top and 37 bottom placements. Two boards require 58 top and 74 bottom, 132 placements before attrition.
+U1, U8 and MK1 remain fitted with the original codes. C17 and C18 remain DNP.
+The two-board quantities are in Sourcing.csv only. Use single-board BOM and CPL together.
+Read USB.md before release. The static check passes and the high-precharge fault model exceeds 5.50 V.

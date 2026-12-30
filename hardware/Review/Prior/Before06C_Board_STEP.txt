@@ -1,0 +1,9 @@
+Board only STEP 1 (-19.4, 19.4, -19.4, 13.85, 0.0, 1.5162) 1255.6855784373304
+Assembly PCB (-19.4, 19.4, -19.4, 13.85, 6.85, 8.4602) 1333.534440311078
+During comparison, the 1.6102 mm gauge is clipped to 1.5162 mm to match KiCad board-only export. Exterior copper and masks add 2 x (0.035 + 0.012) mm.
+Clipped gauge outside board, board outside clipped gauge in mm^3 0.0 0.0
+Included finished gauge (-19.4, 19.4, -19.4, 13.85, 0.0, 1.6102)
+Inert_11mm_wide_7mm_stack.stl bbox [22. 11.  7.] nonmanifold 0 degenerate 0 minarea 38.5
+Crescent_A6_3B_back.stl bbox [42.    41.995  9.5  ] nonmanifold 0 degenerate 0 minarea 3.5160917e-07
+Crescent_A6_3B_front.stl bbox [42.    41.995  7.53 ] nonmanifold 0 degenerate 0 minarea 3.4340331e-07
+Inert_10mm_wide_7mm_stack.stl bbox [22. 10.  7.] nonmanifold 0 degenerate 0 minarea 35.0

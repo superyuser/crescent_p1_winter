@@ -1,0 +1,5 @@
+Row,X,Y,Cu width,Cu length,PTH tool,Nominal length,Drill start X,Drill start Y,Drill end X,Drill end Y,Length from G85,Min annulus nominal,Min drill to different net track or via Cu,Net at min,Closest via hole edge gap
+front,117.898655,101.91733,1.0,1.8,0.6,1.4,118.275,102.054,117.523,101.781,1.400021,0.2,1.06029,/CHG_REQUEST,1.21029
+rear,113.97074,100.487686,1.0,2.1,0.6,1.7,114.488,100.676,113.454,100.3,1.700242,0.2,0.88743,/CHG_REQUEST,2.22208
+front,114.943601,110.036274,1.0,1.8,0.6,1.4,115.319,110.173,114.568,109.899,1.399423,0.2,0.45466,/TEMP_SAFE,0.60466
+rear,111.015686,108.60663,1.0,2.1,0.6,1.7,111.533,108.795,110.499,108.419,1.700242,0.2,0.59886,/VBUS_RAW,0.81097

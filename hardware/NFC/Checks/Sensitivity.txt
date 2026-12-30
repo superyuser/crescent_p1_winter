@@ -1,0 +1,11 @@
+Free-length sensitivity only. Fixed tails, same rolling radius, both leads varied independently.
+Three lengths per lead at 25 lift positions from 0 to 6 inclusive, 0.25 steps, mm.
+Extra free length d shifts both tangencies by d/2 in +Y. No change to guide or solder position.
+Lead 1 delta -0.20   rolling min 0.20499 to Stake_A1   min outside own bonded zones 0.08061
+Lead 1 delta +0.00   rolling min 0.27000 to PCB_1p6102   min outside own bonded zones 0.08108
+Lead 1 delta +0.20   rolling min 0.27000 to PCB_1p6102   min outside own bonded zones 0.08146
+Lead 2 delta -0.20   rolling min 0.27000 to PCB_1p6102   min outside own bonded zones 0.10679
+Lead 2 delta +0.00   rolling min 0.27000 to PCB_1p6102   min outside own bonded zones 0.10698
+Lead 2 delta +0.20   rolling min 0.27000 to PCB_1p6102   min outside own bonded zones 0.10716
+All nine length combinations, smallest sampled wire spacing 0.99000
+This is an ideal path perturbation, not an approved cutting tolerance. Same sampling limits as Motion.txt.

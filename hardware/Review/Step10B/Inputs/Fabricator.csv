@@ -1,0 +1,3 @@
+section,stack,outer_oz,inner_oz,order_mm,reported_finished_mm,signal_layer,plane,requested_diff_ohm,entered_gap_mm,displayed_gap_mm,recommended_width_mm,routed_width_mm,source
+Main,JLC04161H-7628,1,0.5,1.6,1.59,L1,L2,90,0.2000,0.1999,0.2906,0.3000,https://jlcpcb.com/pcb-impedance-calculator
+Diagonal,JLC04161H-7628,1,0.5,1.6,1.59,L1,L2,90,0.2515,0.2515,0.3195,0.3000,https://jlcpcb.com/pcb-impedance-calculator

@@ -1,0 +1,15 @@
+All 78 existing footprints retained at the same XY, angle and layer with the same value and DNP state.
+Board outline unchanged. 22 edge objects.
+Added references: ['C17', 'C18', 'TP10', 'TP11']
+Existing pad net changes: {('U1', '52', (96.05, 112.77)): '/NFC1', ('U1', '54', (96.05, 113.57)): '/NFC2'}
+Existing copper removed/changed: [('Net-(U1-SWDCLK)', 'PCB_TRACK', 0, (95.15, 113.15), (94.9, 112.9), 150000), ('Net-(U1-SWDCLK)', 'PCB_TRACK', 0, (94.9, 112.9), (91.8, 112.9), 150000)]
+Additional or reshaped tracks/vias by net: {'/NFC1': 6, '/NFC2': 5, 'GND': 3, 'Net-(U1-SWDCLK)': 3}
+New connections:
+('C17', '1', (89.53, 112.36)) /NFC1
+('C17', '2', (88.57, 112.36)) GND
+('C18', '1', (89.53, 113.64)) /NFC2
+('C18', '2', (88.57, 113.64)) GND
+('TP10', '1', (90.8, 112.36)) /NFC1
+('TP11', '1', (90.8, 113.64)) /NFC2
+No USB track changes. No changes to any other signal routing.
+Front side hand terminals have no paste apertures.

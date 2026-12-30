@@ -1,0 +1,6 @@
+20C installed guide film and channels agree with the three KiCad User.5 rectangles.
+Board XY footprint in mm 91.91 108.825 94.24 109.995
+Front mask pad box minimum 0.61000 mm at U1-44
+Via copper gap 0.20000 mm at /FLASH_IO0
+Via copper gap 0.20500 mm at /CHG_REQUEST
+This is a nominal XY screen. Check the actual surface finish, silkscreen, adhesive and placement on the trial PCB.

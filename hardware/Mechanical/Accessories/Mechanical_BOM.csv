@@ -1,0 +1,15 @@
+﻿Part,Qty,Material or type,Dimensions in mm,Assembly note
+Front & rear,1 each,Tough insulating polymer,42 OD / 14.4 opening,Accurate resin or machined trial. Ream critical bores. Tap the tray.
+REC / MARK / BAT,1 each,Smooth rigid polymer,3.08 head / 1.80 stem / 1.03 tip,Dots 1 / 2 / 3. Set each stop after testing.
+Keeper_x3,3,Rigid polymer,2.95 OD / 1.94 ID / 0.40,File contains one. Bond to stem alone.
+H1 H2 screws,2,Cross-recess pan head M1.6 x 0.35,8 under head / max head 3.20 x 1.30,Verify actual fit and usable thread depth.
+Mic gasket,1,Soft closed-cell non-shedding acoustic foam with adhesive,OD 2.00 / ID 1.10 / 1.50 free stack,"1.24 installed. Use a precision die cut. Verify load, squeeze and recovery."
+H1 H2 pads,2,Compliant dielectric foam,OD 3.60 / ID 2.10 / 0.25 free stack,0.20 installed. Locate under front posts.
+Lower stop pads,2,Compliant dielectric foam,OD 1.60 / 0.40 free stack,0.30 installed. Locate under front stops.
+D1 D2 straight guides,2,Optical-grade PMMA or PC rod,1.00 diameter / 8.15 length,Polish both ends. Flush outside. Confirm light transfer and separation.
+M1 mounting strip,1,PSA compatible with motor sleeve and tray,2.80 x 7.00 x 0.20 installed,"Stationary sleeve only. Test shear, clocking and vibration."
+Adhesives,as needed,Compatible non-blooming adhesive for light guides and polymer keeper bonds,Metered fillets outside moving / optical surfaces,Qualify on scrap. Bond lines outside modeled hardware need separate clearance checks.
+Inert stack gauges,1 each,Nonconductive test block,22 x 10 x 7.00 and 7.20,"Trial only. Includes seat, pack, growth and film. Use one at a time."
+Battery seat and film,1 each,Model allowances pending pack approval,0.25 seat / 0.15 dielectric film,Separate 0.60 reserve is empty volume. See electrical holds.
+20C front selection,1,Use Front_20C for the front in row 2,20.2 x 12.2 crown / local +0.45,Retain Rear_07B. Confirm roof thickness and seat.
+20C antenna and harness,1 set,See NFC/BOM_delta.csv for the full item list,Includes Twin_guide_20C and adhesives,Count these items once across both lists.

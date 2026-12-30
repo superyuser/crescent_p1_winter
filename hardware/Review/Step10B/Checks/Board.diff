@@ -1,0 +1,31 @@
+--- Step08_B_fill
++++ Step10B
+@@ -30814,7 +30814,7 @@
+ 		(uuid "61d39658-d51f-48b7-b4ff-3e7853ac7af5")
+ 	)
+ 	(segment
+-		(start 113 104.1)
++		(start 112.85 104.06)
+ 		(end 112.8 104.6)
+ 		(width 0.2)
+ 		(layer "B.Cu")
+@@ -30822,8 +30822,8 @@
+ 		(uuid "9a88a2f2-de41-49de-beb9-d5a586b9ee2d")
+ 	)
+ 	(segment
+-		(start 112.9 103.9)
+-		(end 113 104.1)
++		(start 112.75 103.86)
++		(end 112.85 104.06)
+ 		(width 0.2)
+ 		(layer "B.Cu")
+ 		(net "/D_N")
+@@ -30847,7 +30847,7 @@
+ 	)
+ 	(segment
+ 		(start 111.889909 103.52944)
+-		(end 112.9 103.9)
++		(end 112.75 103.86)
+ 		(width 0.2)
+ 		(layer "B.Cu")
+ 		(net "/D_N")

@@ -1,0 +1,25 @@
+Subject — YDL 601020 three-wire sample drawing and harness feasibility
+
+Hello,
+
+We are evaluating a protected YDL 601020 100 mAh pack for a small wearable. Could you confirm feasibility and send an assembly drawing before we place an order?
+
+Please show the maximum finished length, width and thickness including the protection board, folds, wrap and 10 kΩ NTC. Our trial allows 22 × 10 × 6 mm at delivery and 6.60 mm through normal service. What expansion and stress-free mounting clearances do you require? Please confirm whether the wire exit can be on the long edge at the protection board end.
+
+Our proposed wire exit height is 3.45 mm above the rear face of the pack and 1.55 mm below the PCB at the plug. We need a genuine keyed JST SHR-03V-S-B mating to SM03B-SRSS-TB. Board pin 1 must receive protected positive, 2 protected negative, 3 the NTC referenced to protected negative. Please show both mating faces with pin numbers. Our proposed wire centers are 2.35, 1.35 and 0.35 mm inboard from the protection board end, respectively. Can you confirm actual offsets and wire height from the rear face? Please show the bend-free length at each end and the wire center height at the mated connector.
+
+Please confirm whether you can supply three separate stranded 30 AWG leads with insulated OD no greater than 0.55 mm, approved crimps and a one-time 1.75 mm centerline bend radius. We measure free length along the insulated lead between the pack wrap and plug housing, excluding embedded portions. Please quote nominal free lengths of 23.0 / 21.0 / 19.0 mm for pins 1, 2 and 3 respectively.
+
+Can you hold ±0.5 mm per lead? Please suggest achievable dimensions if these are outside your process and confirm whether you can supply an inert harness sample for mechanical tests. Please specify the required strain relief and assembly slack. 
+
+Could you confirm the following for the exact protected 601020 pack with NTC and JST-SH?
+
+1. Please provide the approved charging range and derating versus temperature. We read 10–45 °C in Rev A0. Does that apply to measured cell surface temperature, ambient temperature or both?
+2. Your specification lists a 4.20 V limit. Our candidate charger regulates to 4.20 V nominal with ±0.5% tolerance, giving a possible upper endpoint of 4.221 V. Can you explicitly approve this full range? If not, please state the hard maximum including tolerance and permissible transients.
+3. Can you approve a 25 mA nominal charge (design estimate 23.5–26.5 mA, pending measurements), roughly 5 mA precharge and 2.5 mA typical termination? We recognize that the listed standard charge is 20 mA to 1 mA. Please state the allowed termination range, low-voltage recovery policy, and any prohibition on the charger’s approximately 7 mA trickle mode at very low voltage.
+4. Please send the installed NTC part number, guaranteed resistance limits at 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50 °C, beta test interval and tolerance, wiring reference, mounting drawing, thermal time constant and maximum sensor-to-cell error in the finished pack. Please specify the test conditions.
+5. Can you approve a 50 mA maximum total discharge including brief haptic motor cues? We saw the motor-load caution on your product page. We would appreciate the allowed continuous and pulse currents for the fully protected pack.
+
+This is a feasibility inquiry only. Please wait for written drawing approval before building.
+
+Thank you.

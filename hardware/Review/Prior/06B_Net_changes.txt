@@ -1,0 +1,23 @@
+Crescent P1 A6.3B-T   /   06B purchasing revision
+25 December 2026    •    KiCad 10.0.8
+
+Baseline archive SHA-256   e95c8953e01c0481d91eb56c736c03888b633ea9e65439ebd1272b81f8cf8697
+Baseline PCB SHA-256       89644e29f9e962641d991a731470b58fb620b5e8c1fb6e7b56318a171a20b80a
+06B PCB SHA-256            e4ebc5adc5cd2d5b1859af808992707b9f1364e105d66f5cbf79ea9bb4f03f30
+
+Zero active ERC and DRC findings, opens or parity differences. Inherited
+ignored rules are unchanged and listed in ERC.json and DRC.json.
+All 95 nets and 274 (reference, pin) entries match the source XML exactly.
+78 board references. 67 BOM lines including manually wired M1.
+46 assembly part numbers all have JLCPCB identifiers. 42 showed stock.
+66 placements have identical XY, rotation and side. Only the MK1
+placement value and package name change. Existing geometry is preserved.
+MK1 and R30 are the only MPN changes. C13, R14, R15 and R31 gained IDs.
+Schematic fields, footprint properties and BOM were cross-checked by reference.
+Project rules and .kicad_pro match the original byte for byte.
+
+Replotted both copies with zone checking. The 11 Gerbers and 2 drill
+files match after removal of creation timestamps. See Layer_comparison.csv.
+No Gerbers or drills are supplied for production in this review archive.
+These checks do not establish component availability, assembly quality,
+pulse survival, USB compliance, RF, acoustic or live-cell safety.

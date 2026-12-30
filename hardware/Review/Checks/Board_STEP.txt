@@ -1,0 +1,11 @@
+06C   /   PCB shape verification   /   mm and mm³
+KiCad board-only STEP   (-19.4, 19.4, -19.4, 13.85, 0.0, 1.5162)   volume 1255.3216883
+06B finished gauge      (-19.4, 19.4, -19.4, 13.85, 0.0, 1.6102)   volume 1333.5344403
+06C finished gauge      (-19.4, 19.4, -19.4, 13.85, 0.0, 1.6102)   volume 1333.1479900
+Clipped finished gauge minus KiCad body and converse   0.0000000   0.0000000
+New finished gauge minus 06B and converse   0.0000000   0.3864501
+Predicted removal from two 0.20 mm slot extensions at 0.60 width, thickness 1.6102   0.3864480
+KiCad board-only thickness 1.5162 plus two outside faces of 0.035 copper and 0.012 mask gives 1.6102. Vias omitted in mechanical gauges.
+Assembly STEP reload   84 valid named solids. Same locations, part bounds and colors. Only the PCB solid was replaced.
+PCB in assembly   (-19.4, 19.4, -19.4, 13.85, 6.85, 8.4602)
+FDM blank re-meshed. Watertight and consistently oriented. Volume 1333.08714. Tessellation tolerance 0.002 mm, angular tolerance 0.045 rad.
